@@ -21,7 +21,7 @@
 7. 除非我明确要求，不要修改 .obsidian/、.claude/、.agents/、.git/、.gitignore。
 8. 不要修改 .claude/skills/ 和 .agents/skills/ 中的外部 skill 文件。
 9. 批量修改前先给计划。
-10. 每次 ingest 后更新 wiki/index.md 和 wiki/log.md。
+10. 每次 ingest 后更新 wiki/index.md 和 wiki/log.md。wiki/log.md 的条目按时间**倒序排列**（最新的在最前面）。
 11. 每次大规模修改后提醒我查看 git diff。
 12. 默认用中文回答和编写 wiki 页面，必要英文术语可以保留英文。
 13. 每个重要结论都要能追溯到 raw/ 或已有 wiki 页面。

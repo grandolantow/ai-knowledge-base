@@ -4,20 +4,20 @@
   "title": "Initialize Obsidian AI knowledge base",
   "titleGenerationStatus": "success",
   "createdAt": 1780918079349,
-  "updatedAt": 1780919611787,
-  "lastResponseAt": 1780919611787,
+  "updatedAt": 1780989740607,
+  "lastResponseAt": 1780989740607,
   "sessionId": "87215b41-92bb-4b24-9508-35933b80d199",
   "providerState": {
     "providerSessionId": "87215b41-92bb-4b24-9508-35933b80d199"
   },
   "usage": {
     "model": "opus",
-    "inputTokens": 162,
+    "inputTokens": 77,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 48640,
+    "cacheReadInputTokens": 183680,
     "contextWindow": 200000,
-    "contextTokens": 48802,
-    "percentage": 24,
+    "contextTokens": 183757,
+    "percentage": 92,
     "contextWindowIsAuthoritative": true
   }
 }
